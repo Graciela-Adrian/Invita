@@ -1,0 +1,420 @@
+html{
+    scroll-behavior:smooth;
+  }
+  
+  @font-face{
+    font-family:'Embassy';
+    src:url('fonts/EmbassyBT.ttf');
+  }
+  
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+  }
+  
+  body{
+  
+    width:100%;
+  
+    overflow-x:hidden;
+  
+    overflow-y:auto;
+  
+    font-family:Arial,sans-serif;
+  
+    color:white;
+  
+  }
+  
+  /* VIDEO */
+  
+  #bg-video{
+  
+    position:fixed;
+  
+    top:0;
+    left:0;
+  
+    width:100%;
+    height:100%;
+  
+    object-fit:cover;
+  
+    z-index:-2;
+  
+  }
+  
+  /* CONTENEDOR PRINCIPAL */
+  
+  .overlay{
+  
+    width:100%;
+  
+    min-height:100vh;
+  
+    display:flex;
+  
+    flex-direction:column;
+  
+    align-items:center;
+  
+    justify-content:flex-start;
+  
+    padding-top:40px;
+  
+    padding-bottom:80px;
+  
+  }
+  
+  /* CAJA CENTRAL */
+  
+  .fade{
+  
+    width:92%;
+  
+    max-width:500px;
+  
+    margin:20px auto;
+  
+    padding:25px;
+  
+    text-align:center;
+  
+    background:rgba(0,0,0,0.25);
+  
+    border-radius:25px;
+  
+    backdrop-filter:blur(3px);
+  
+    animation:fade 2s ease;
+  
+  }
+  
+  /* ANIMACION */
+  
+  @keyframes fade{
+  
+    from{
+  
+      opacity:0;
+  
+      transform:translateY(20px);
+  
+    }
+  
+    to{
+  
+      opacity:1;
+  
+      transform:translateY(0);
+  
+    }
+  
+  }
+  
+  /* TITULO */
+  
+  h1{
+  
+    font-family:'Embassy';
+  
+    font-size:4rem;
+  
+    margin-bottom:10px;
+  
+    text-shadow:0 0 20px black;
+  
+  }
+  
+  /* FECHA */
+  
+  .date{
+  
+    font-size:1.4rem;
+  
+    margin-bottom:30px;
+  
+    text-shadow:0 0 10px black;
+  
+  }
+  
+  /* CONTADOR */
+  
+  #countdown{
+  
+    display:flex;
+  
+    justify-content:center;
+  
+    gap:15px;
+  
+    margin-bottom:35px;
+  
+    flex-wrap:wrap;
+  
+  }
+  
+  #countdown div{
+  
+    background:rgba(255,255,255,0.15);
+  
+    padding:15px;
+  
+    border-radius:15px;
+  
+    min-width:70px;
+  
+    backdrop-filter:blur(5px);
+  
+  }
+  
+  #countdown span{
+  
+    display:block;
+  
+    font-size:1.8rem;
+  
+    font-weight:bold;
+  
+  }
+  
+  /* FRASE */
+  
+  .phrase{
+  
+    margin-bottom:30px;
+  
+    font-size:1.6rem;
+  
+    font-style:italic;
+  
+    text-align:center;
+  
+    line-height:1.4;
+  
+    text-shadow:0 0 10px black;
+  
+  }
+  
+  /* BOTONES */
+  
+  .buttons{
+  
+    display:flex;
+  
+    flex-direction:column;
+  
+    gap:15px;
+  
+  }
+  
+  .btn{
+  
+    width:100%;
+  
+    text-decoration:none;
+  
+    background:white;
+  
+    color:black;
+  
+    padding:18px;
+  
+    border-radius:50px;
+  
+    font-weight:bold;
+  
+    font-size:1.1rem;
+  
+    transition:0.3s;
+  
+    display:flex;
+  
+    justify-content:center;
+  
+    align-items:center;
+  
+    text-align:center;
+  
+  }
+  
+  .btn:hover{
+  
+    transform:scale(1.03);
+  
+  }
+  
+  .gift{
+  
+    background:#ffd700;
+  
+  }
+  
+  /* TEXTO REGALO */
+  
+  .gift-text{
+  
+    margin-top:25px;
+  
+    margin-bottom:20px;
+  
+    font-size:1rem;
+  
+    line-height:1.6;
+  
+    max-width:320px;
+  
+    text-align:center;
+  
+    text-shadow:0 0 10px black;
+  
+    margin-left:auto;
+  
+    margin-right:auto;
+  
+  }
+  
+  /* ALIAS */
+  
+  .alias{
+  
+    margin-top:20px;
+  
+    font-size:1rem;
+  
+    letter-spacing:1px;
+  
+    text-shadow:0 0 10px black;
+  
+  }
+  
+  /* QR */
+  
+  .qr{
+  
+    width:170px;
+  
+    margin-top:20px;
+  
+    border-radius:20px;
+  
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+  
+    display:block;
+  
+    margin-left:auto;
+  
+    margin-right:auto;
+  
+  }
+  
+  /* BOTON MUSICA */
+  
+  #music-toggle{
+  
+    position:fixed;
+  
+    top:20px;
+  
+    right:20px;
+  
+    width:50px;
+  
+    height:50px;
+  
+    border:none;
+  
+    border-radius:50%;
+  
+    background:rgba(255,255,255,0.2);
+  
+    color:white;
+  
+    font-size:1.2rem;
+  
+    backdrop-filter:blur(5px);
+  
+    cursor:pointer;
+  
+    z-index:999;
+  
+    transition:0.3s;
+  
+  }
+  
+  #music-toggle:hover{
+  
+    transform:scale(1.1);
+  
+  }
+  
+  /* RESPONSIVE */
+  
+  @media(max-width:768px){
+  
+    h1{
+  
+      font-size:2.5rem;
+  
+    }
+  
+    .date{
+  
+      font-size:1.1rem;
+  
+    }
+  
+    .phrase{
+  
+      font-size:1.3rem;
+  
+    }
+  
+    #countdown{
+  
+      gap:10px;
+  
+    }
+  
+    #countdown div{
+  
+      min-width:60px;
+  
+      padding:10px;
+  
+    }
+  
+    #countdown span{
+  
+      font-size:1.5rem;
+  
+    }
+  
+    .fade{
+  
+      padding:20px;
+  
+    }
+  
+    .btn{
+  
+      font-size:1rem;
+  
+      padding:16px;
+  
+    }
+  
+    .gift-text{
+  
+      font-size:0.95rem;
+  
+    }
+  
+    .qr{
+  
+      width:150px;
+  
+    }
+  
+  }
